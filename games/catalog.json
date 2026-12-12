@@ -1,0 +1,5 @@
+[
+ {"slug":"cloudstep","title":"Cloudstep","genre":"Platformer","color":"#9fa6ff","controls":"Move left or right and tap A to jump. Collect three gems and reach the flag. Start restarts."},
+ {"slug":"slipstream","title":"Slipstream","genre":"Racing","color":"#ff906a","controls":"Press A to race. Steer left or right, hold A for boost or B to brake. Fill the gold meter."},
+ {"slug":"mosslight","title":"Mosslight","genre":"Adventure","color":"#b9ef65","controls":"Press A to start. Follow the lights with the D-pad and hold B to sprint. Find all five in 20 seconds."}
+]

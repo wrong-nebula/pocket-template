@@ -1,0 +1,24 @@
+{
+  "name":"pocket-game",
+  "version":"1.0.0",
+  "type":"module",
+  "private":true,
+  "engines":{"node":">=20"},
+  "scripts":{
+    "start":"node scripts/kit.mjs start",
+    "dev":"node scripts/kit.mjs dev",
+    "build":"node scripts/kit.mjs build",
+    "test":"tsc --noEmit && node scripts/kit.mjs test",
+    "publish":"node scripts/kit.mjs publish",
+    "rom":"node scripts/kit.mjs rom"
+  },
+  "devDependencies":{
+    "@jitl/quickjs-singlefile-mjs-release-sync":"0.32.0",
+    "@jitl/quickjs-singlefile-browser-release-sync":"0.32.0",
+    "quickjs-emscripten-core":"0.32.0",
+    "boytacean":"0.16.1",
+    "esbuild":"0.28.2",
+    "typescript":"5.9.3",
+    "pngjs":"7.0.0"
+  }
+}

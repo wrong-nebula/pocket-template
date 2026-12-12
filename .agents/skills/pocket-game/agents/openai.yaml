@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pocket Game"
+  short_description: "Build and playtest Clay Pocket cartridges"
+  default_prompt: "Use $pocket-game to build and test an original Pocket game."

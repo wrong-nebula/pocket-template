@@ -1,0 +1,8 @@
+node_modules/
+test-output/
+dist/*.pocket
+!dist/game.pocket
+.env*
+.DS_Store
+*.gb
+*.gbc

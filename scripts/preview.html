@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Pocket preview</title>
+<style>body{background:#131417;color:white;font:16px system-ui;display:grid;place-items:center;text-align:center;height:95dvh}img{width:240px;image-rendering:pixelated;border-radius:10px}a,button{color:#151618;padding:14px 22px;background:#c6f36b;border-radius:12px;text-decoration:none;border:none;font:bold 16px system-ui;cursor:pointer}button{background:#333;color:white}p{margin:25px auto;max-width:470px}</style>
+<main><img alt=""><h1>Building…</h1><p></p><a hidden target="_blank" rel="noreferrer">Play on Chromatic ↗</a> <button onclick="location.reload()">Rebuild</button><p>Preview opens on Clay. The cartridge stays in your browser’s URL fragment. Nothing is published.</p></main>
+<script>
+(async()=>{
+ const r=await fetch('/game.pocket'),text=await r.text()
+ if(!r.ok){document.querySelector('h1').textContent='Build failed';document.querySelector('p').textContent=text;return}
+ const cart=JSON.parse(text)
+ document.querySelector('img').src='data:image/png;base64,'+cart.cover
+ document.querySelector('h1').textContent=cart.title
+ document.querySelector('p').textContent=cart.controls
+ const a=document.querySelector('a')
+ a.href='https://clay.now/pocket/#preview='+btoa(unescape(encodeURIComponent(text)));a.hidden=false
+})()
+</script></html>
